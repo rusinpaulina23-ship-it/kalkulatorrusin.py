@@ -1,0 +1,16 @@
+print("--- PROGRAM: KALKULATOR ---")
+a = float(input("Pierwsza liczba: "))
+b = float(input("Druga liczba: "))
+op = input("Operacja (+, -, *, /): ")
+
+if op == "+":
+    print("Wynik:", a + b)
+elif op == "-":
+    print("Wynik:", a - b)
+elif op == "*":
+    print("Wynik:", a * b)
+elif op switch "/":
+    if b != 0:
+        print("Wynik:", a / b)
+    else:
+        print("Błąd: Nie dziel przez zero!")
